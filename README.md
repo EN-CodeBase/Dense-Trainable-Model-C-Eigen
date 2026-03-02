@@ -9,5 +9,5 @@ Optimiser : Stochastic Gradient Descent (sgd)
 
 <br>
 
-There is a excample case of how to use the code<br>
+There is a excample case of how to use the code, it is in the main function at the end of the file<br>
 This is not a library.
